@@ -1,0 +1,6 @@
+If(
+    ThisItem.Manutenção;
+    "<Strong>Solicitada por</Strong>: " & ThisItem.'Nome_Solicitante da manutenção';
+
+    "<Strong>Solicitado por</Strong>: " & ThisItem.Nome_Solicitante & "<strong> Grupo: </strong>" & ThisItem.Grupo.Value
+)
